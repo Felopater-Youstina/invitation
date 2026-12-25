@@ -44,9 +44,9 @@
   .lede{font-family:var(--serif);font-size:clamp(20px,5.2vw,24px);color:var(--muted);max-width:26em;margin:26px auto 34px;font-style:italic;opacity:0;animation:fade 1.4s 1s ease forwards}
   .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;font-family:var(--sans);font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;text-decoration:none;color:var(--paper);background:var(--burgundy);padding:16px 30px;transition:background .3s ease,transform .3s var(--ease);opacity:0;animation:fade 1.2s 1.3s ease forwards}
   .btn:active{background:#5c1520;transform:scale(.98)}
-  .photo{position:relative;width:min(74%,300px);aspect-ratio:1;border-radius:50%;will-change:transform}
+  .photo{position:relative;width:min(74%,300px);aspect-ratio:1;flex-shrink:0;border-radius:50%;will-change:transform}
   .photo .frame{position:absolute;inset:-12px 12px 12px -12px;border:1px solid var(--line);border-radius:50%;pointer-events:none;transform:translate(-10px,10px);opacity:0;animation:fade 1.6s .4s ease forwards}
-  .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:50%;position:relative;z-index:1;box-shadow:0 24px 50px -24px rgba(43,35,38,.35);opacity:0;transform:scale(1.04);animation:photoIn 1.8s .1s var(--ease) forwards}
+  .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;border-radius:50%;position:absolute;inset:0;z-index:1;box-shadow:0 24px 50px -24px rgba(43,35,38,.35);opacity:0;transform:scale(1.04);animation:photoIn 1.8s .1s var(--ease) forwards}
   @keyframes photoIn{to{opacity:1;transform:none}}
   .scroll-cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:1px;height:48px;background:var(--line);overflow:hidden}
   .scroll-cue::after{content:"";position:absolute;left:0;top:-30px;width:1px;height:30px;background:var(--gold);animation:cue 2.2s ease-in-out infinite}
